@@ -1,0 +1,12 @@
+:root {
+  --mostaza: #D9A31C;
+  --beige: #F9E5C9;
+  --verde: #5C7A3E;
+  --marron: #3B2C11;
+  --ojo: #733626;
+}
+
+/* Ejemplos de uso */
+.bg-mostaza { background-color: var(--mostaza); }
+.text-marron { color: var(--marron); }
+.btn-verde { background-color: var(--verde); color: white; }
